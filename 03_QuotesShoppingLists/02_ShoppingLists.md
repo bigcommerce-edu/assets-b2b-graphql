@@ -223,6 +223,7 @@ query GetShoppingList(
                     variantId
                     quantity
                     productName
+                    productSku
                     baseSku
                     variantSku
                     basePrice
